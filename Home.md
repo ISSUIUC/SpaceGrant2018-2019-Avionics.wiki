@@ -14,4 +14,3 @@ Developing such a system would not have been possible without perhaps one of the
 * Ryan Okamoto - IMU Software and Sensor Fusion
 * Ayberk Yaraneri - Sensor Enthusiast, Wingding Linguist
 
-![](https://drive.google.com/file/d/1kLPNaJLbBm--Gswe8lQDxf5O3PWWrm-m/view)
