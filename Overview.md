@@ -1,4 +1,4 @@
-![](https://github.com/ISSUIUC/SpaceGrant2018-2019-Avionics/blob/master/docs/steve_pretty.jpg)
+<img src="https://github.com/ISSUIUC/SpaceGrant2018-2019-Avionics/blob/master/docs/steve_pretty.jpg" width="400">
 
 Steve is an avionics package designed to collect data during the flight of a supersonic rocket. The competition rules mandate the utilization of commercially available altimeters for the task of triggering  ejection charges. Our task was to design a ***non-commercial*** sensor suite that meets the following criteria:
 
